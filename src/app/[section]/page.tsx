@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 import { notFound } from "next/navigation";
 
 const pages: Record<string, { title: string; description: string }> = {
@@ -82,17 +84,17 @@ export default async function SectionPage({
   return (
     <main>
       <header>
-        <a href="/">Delix</a>
+        <Link href="/">Delix</Link>
         <nav aria-label="Page navigation">
-          <a href="/">Home</a>
-          <a href="/docs">Documentation</a>
-          <a href="/githubcenter">GitHub Center</a>
+          <Link href="/">Home</Link>
+          <Link href="/docs">Documentation</Link>
+          <Link href="/githubcenter">GitHub Center</Link>
         </nav>
       </header>
       <section>
         <h1>{page.title}</h1>
         <p>{page.description}</p>
-        <p><a href="/">Return to home</a></p>
+        <p><Link href="/">Return to home</Link></p>
       </section>
       <footer><p>Delix — official website</p></footer>
     </main>
