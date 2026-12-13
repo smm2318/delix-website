@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 const sections = [
   ["About", "/about"],
   ["Documentation", "/docs"],
@@ -18,10 +20,10 @@ export default function HomePage() {
   return (
     <main>
       <header>
-        <a href="/">Delix</a>
+        <Link href="/">Delix</Link>
         <nav aria-label="Main navigation">
           {sections.map(([label, href]) => (
-            <a key={href} href={href}>{label}</a>
+            <Link key={href} href={href}>{label}</Link>
           ))}
         </nav>
       </header>
@@ -32,8 +34,8 @@ export default function HomePage() {
         <p>The official home of the Delix programming language.</p>
         <p>Language specifications and official releases are currently in progress.</p>
         <p>
-          <a href="/docs">Explore documentation</a>{" "}
-          <a href="/about">About Delix</a>
+          <Link href="/docs">Explore documentation</Link>{" "}
+          <Link href="/about">About Delix</Link>
         </p>
       </section>
 
